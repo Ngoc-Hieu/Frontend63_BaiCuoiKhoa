@@ -1,0 +1,178 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-Bold.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-BoldItalic.ttf');
+    font-weight: 700;
+    font-style: italic;
+}
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-SemiBold.ttf');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+@font-face {
+    font-family: "Space Mono";
+    src: url('../font/Space_Mono/SpaceMono-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+*{
+    
+    font-family: "Work Sans";
+    font-weight: 300;
+}
+
+body{
+    margin: 0;
+    background-color: #2B2B2B;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+
+}
+.right{
+    display: flex;
+}
+.list_head{
+    display: flex;
+    color: #FFFFFF;
+    list-style-type: none;
+    align-items: center;
+}
+.list_head li a{
+    font-family: 'Work Sans';
+    font-weight: 600;
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.list_head li button{
+    color: #FFFFFF;
+    background-color: #A259FF;
+    width: 152px;
+    height: 60px;
+    border-radius: 20px;
+    border: none;
+    
+}
+.list_head li button i{
+    background-color: #A259FF;
+    width: 100%;
+    font-size: 16px;
+}
+main{
+    color: #FFFFFF;
+    display: flex;
+}
+
+.right_content{
+    margin-left: 60px;
+}
+.top_content{
+    width: 460px;
+    height: 146px;
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+.top_content h2{
+    font-weight: 600;
+    
+}
+
+.bottom_content{
+    display: block;
+}
+.bottom_content form input{
+    background-color: #FFFFFF;
+    width: 330px;
+    height: 46px;
+    border: none;
+    margin-top: 15px;
+    border-radius: 20px;
+    position:relative;
+    padding-left: 30px;
+}
+
+.bottom_content button{
+    background-color: #A259FF;
+    margin-top: 30px;
+    border-radius: 20px;
+    width: 330px;
+    height: 46px;
+    color: #FFFFFF;
+    border: none;
+}
+
+footer{
+    background-color: #3B3B3B;
+    color: #CCCCCC;
+    padding: 40px 147px;
+    box-sizing: border-box;
+    margin: 0;
+}
+.foot{
+    display: flex;
+}
+.foot .left .foot_content p{
+    width: 238px;
+}
+
+.mid h5{
+    font-size: 22px;
+    margin-top: 0px;
+    color:#FFFFFF;
+    font-weight: 600;
+    font-family: 'Space Mono';
+    margin: 0 ;
+}
+.right h5{
+     font-family: 'Space Mono';
+     font-size: 22px;
+    margin-top: 0px;
+    color:#FFFFFF;
+    font-weight: 600;
+}
+.mail input{
+    width: 420px;
+    height: 60px;
+    position: absolute;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    box-sizing: border-box;
+    padding: 30px;
+}
+.mail button{
+    box-sizing: border-box;
+    position: relative;
+    width: 179px;
+    height: 60px;
+    background-color: #A259FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    left: 241px;
+    
+}

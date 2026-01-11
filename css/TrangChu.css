@@ -1,0 +1,444 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-Bold.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-BoldItalic.ttf');
+    font-weight: 700;
+    font-style: italic;
+}
+@font-face {
+    font-family: "Work Sans";
+    src: url('../font/Work_Sans/static/WorkSans-SemiBold.ttf');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+@font-face {
+    font-family: "Space Mono";
+    src: url('../font/Space_Mono/SpaceMono-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+*{
+    box-sizing: border-box;
+    font-family: "Work Sans";
+    font-weight: 300;
+    color: #FFFFFF;
+}
+a{
+    text-decoration: none;
+}
+body{
+    margin: 0;
+    background-color: #2B2B2B;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-content: center;
+
+}
+.right{
+    display: flex;
+}
+.list_head{
+    display: flex;
+    color: #FFFFFF;
+    list-style-type: none;
+    align-items: center;
+}
+.list_head li a{
+    font-family: 'Work Sans';
+    font-weight: 600;
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.list_head li button{
+    color: #FFFFFF;
+    background-color: #A259FF;
+    width: 152px;
+    height: 60px;
+    border-radius: 20px;
+    border: none;
+    font-family: 'Work Sans';
+    font-weight:bold ;
+    
+}
+.list_head li button i{
+    background-color: #A259FF;
+    width: 100%;
+    font-size: 16px;
+}
+
+footer{
+    background-color: #3B3B3B;
+    color: #CCCCCC;
+    padding: 40px 147px;
+    box-sizing: border-box;
+    margin-top: 40px;
+}
+.foot{
+    display: flex;
+}
+.foot .left .foot_content p{
+    width: 238px;
+}
+
+.mid h5{
+    font-size: 22px;
+    margin-top: 0px;
+    color:#FFFFFF;
+    font-weight: 600;
+    font-family: 'Space Mono';
+    margin: 0 ;
+}
+.right h5{
+     font-family: 'Space Mono';
+     font-size: 22px;
+    margin-top: 0px;
+    color:#FFFFFF;
+    font-weight: 600;
+}
+.mail input{
+    width: 420px;
+    height: 60px;
+    position: absolute;
+    background-color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    box-sizing: border-box;
+    padding: 30px;
+}
+.mail button{
+    box-sizing: border-box;
+    position: relative;
+    width: 179px;
+    height: 60px;
+    background-color: #A259FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 20px;
+    left: 241px;
+    
+}
+main{
+    box-sizing: border-box;
+    
+}
+.discover{
+    display: flex;
+    padding: 80px 100px;
+}
+.discover .left{
+    width: 510px;
+}
+.discover .left h1{
+    padding-right: 20px;
+    font-family: 'Work Sans';
+    color: #FFFFFF;
+    font-size: 67px;
+    font-weight: 600;
+}
+.discover .left p{
+    color: #FFFFFF;
+    font-size: 22px;
+    padding-right: 25px;
+}
+.discover .left button{
+    width: 224px;
+    height: 60px;
+    border-radius: 20px;
+    background-color: #A259FF;
+    color: #FFFFFF;
+    border: none;
+}
+.statistical{
+    display: flex;
+    color: #FFFFFF;
+}
+.statistical .dg h4{
+    font-family: 'Space Mono';
+    font-size: 28px;
+    font-weight: bold;
+}
+.discover .right{
+    margin-left: 30px;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+    display: block;
+    width: 510px;
+    height: 510px;
+    box-sizing: border-box;
+}
+.discover .right img{
+    width: 510px;
+    height: 401px;
+}
+.discover .right .right_content h5{
+    font-size: 22px;
+    margin-left: 20px;
+}
+.r1{
+     display: flex;
+    margin:0px 20px;
+}
+.discover .right .right_content .r1 img{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    margin-top: -25px;
+    
+}
+.discover .right .right_content .r1 p{
+    font-size: 16px;
+    margin-left: 12px;
+    margin-top: -20px;
+    color: #FFFFFF;
+}
+.trending_collection{
+    padding: 0px 100px;
+    padding-bottom: 20px;
+}
+.trending_collection .title h3{
+    font-size: 38px;
+    font-weight: 500;
+}
+.trending_collection .title p{
+    font-size: 22px;
+    
+}
+.list_trending{
+    display: flex;
+    flex-wrap: wrap;
+}
+.trending{
+    margin-right: 13px;
+}
+.trending img{
+    width: 330px;
+    height: 330px;
+}
+.trend{
+    display: flex;
+}
+.trend img{
+    width: 100px;
+    height: 100px;
+    margin-top:15px;
+    margin-right: 15px;
+}
+.S1025{
+    display: flex;
+    width: 100px;
+    height: 100px;
+    background-color: #A259FF;
+    justify-content: center;
+    border-radius: 10px;
+    border: none;
+    margin-top: 15px;
+}
+
+.S1025 h5{
+    font-size: 22px;
+}
+.trending_bottom h5{
+    font-size: 22px;
+    margin-top: 10px;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+.trending_bottom .r2{
+    display: flex;
+  }
+.trending_bottom .r2 img{
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    margin-top: -25px;
+}
+.trending_bottom .r2 p{
+    font-size: 16px;
+    margin-left: 12px;
+    margin-top: -20px;
+    color: #FFFFFF;
+}
+.trending_bottom .r2 p:hover{
+    color: #A259FF;
+    cursor: pointer;
+}
+.trending_bottom h5:hover{
+    color: #A259FF;
+}
+
+.top_creators .title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.top_creators .title h3{
+    font-size: 38px;
+    font-weight: 500;
+}
+.top_creators .title p{
+    font-size: 22px;   
+}
+.top_creators button{
+    width: 247px;
+    height: 60px;
+    border-radius: 20px;
+    background-color: #2B2B2B;
+    color: #FFFFFF;
+    border: 2px solid #A259FF;
+}
+.top_creators{
+    padding: 80px 100px;
+}
+.list_creators{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.list_creators .creator{
+    box-sizing: border-box;
+    background-color: #3B3B3B;
+    border-radius: 20px;
+    padding: 20px;
+    width: 240px;
+    height: 238px;
+    width: 25%;
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+.creator img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+.creator h5{
+    font-size: 22px;
+    color: #FFFFFF;
+    margin: 10px 0;
+}
+.Browse_Categories{
+    padding: 80px 0px 80px 100px;
+}
+.Browse_Categories .title{
+    font-size: 38px;
+    color: #FFFFFF;
+    font-weight: 500;
+}
+.Browse_Categories .list_categori{
+    display: flex;
+    flex-wrap: wrap;
+}
+.Browse_Categories .list_categori .categori{
+    background-color: #3B3B3B;
+    border-radius: 20px;
+    width: 240px;
+    box-sizing: border-box;
+    margin-right: 30px;
+    margin-top: 30px;
+}
+.Browse_Categories .list_categori .categori img{
+    width: 100%;
+    height: 240px;
+}
+.Browse_Categories .list_categori .categori h5{
+    font-size: 22px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.art img{
+    width: 100%;
+    height: 640px;
+    padding-top: 80px;
+}
+.how_work{
+    padding: 80px 0px 80px 100px;
+}
+.how_work .title{
+    color: #FFFFFF;
+}
+.how_work .title h3{
+    font-size: 38px;
+    font-weight: 500;
+}
+.how_work .title p{
+    font-size: 22px;
+
+}
+.how_work .list_work{
+    display: flex;
+    flex-wrap: wrap;
+}
+.how_work .list_work .work{
+    background-color: #3B3B3B;
+    border-radius: 20px;
+    width: 330px;
+    box-sizing: border-box;
+    margin-right: 30px;
+    margin-top: 30px;
+    padding: 10px 40px;
+}
+.how_work .list_work .work img{
+    width: 100%;
+    height: 240px;
+}
+.how_work .list_work .work h5{
+    font-size: 22px;
+    font-weight: 600;
+    color: #FFFFFF;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+.how_work .list_work .work p{
+    font-size: 16px;
+    color: #858584;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+
+.JOWD{
+    display: flex;
+    background-color: #3B3B3B;
+    padding: 60px;
+    width: 1050px;
+    margin: 40px 115px;
+    border-radius: 15px;
+}
+.JOWD img{
+    width: 425px;
+    height: 310px;
+    margin-right: 80px;
+}
+.JOWD .right h3{
+    font-size: 38px;
+    font-weight: 500;
+}
+.JOWD .right .foot_content p{
+    font-size: 16px;
+    width: 330px;
+    margin-bottom: 30px;
+}
